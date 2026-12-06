@@ -11,7 +11,8 @@ redirect_from:
 
 Education
 ======
-* **M.S. in Energy and Power Engineering**, Beihang University, 2023 - Present
+* **Ph.D. in Computer Science and Technology**, School of Information, Renmin University of China, September 2026 – present (advisor: Professor Qin Jin)
+* **M.S. in Energy and Power Engineering**, Beihang University (entered 2023)
 * **B.E. in Flight Control and Information Engineering**, Beihang University, 2019 - 2023
 
 Work experience

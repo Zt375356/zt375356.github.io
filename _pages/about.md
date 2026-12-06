@@ -10,11 +10,12 @@ redirect_from:
 
 [[中文]](/cn/)
 
-I am currently a Master's student at **Beihang University**, majoring in Energy and Power Engineering. My research interests include **Embodied AI**， **Human-Computer Interaction (HCI)**, **Time Series Analysis**, and **UAV Control**.
+I joined the **School of Information at Renmin University of China** in September 2026 as a Ph.D. student in **Computer Science and Technology**, advised by **Professor Qin Jin**. My research interests include **Embodied AI**, **Human-Computer Interaction (HCI)**, **Time Series Analysis**, and **UAV Control**.
 
 Education
 ======
-* **M.S. in Energy and Power Engineering**, Beihang University, 2023 - Present
+* **Ph.D. in Computer Science and Technology**, School of Information, Renmin University of China, September 2026 – present (advisor: Professor Qin Jin)
+* **M.S. in Energy and Power Engineering**, Beihang University (entered 2023)
 * **B.E. in Flight Control and Information Engineering**, Beihang University, 2019 - 2023
 
 Research Internships
